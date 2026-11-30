@@ -1,5 +1,9 @@
 # mediawiki-extensions-Ainut
 
+Ainut is a MediaWiki extension for applications and reviews for Aineeton kulttuuriperintö.
+
+**Maintenance ended on November 30, 2026. Version 1.2.0 is the final version.**
+
 How to edit applications manually:
 
 ```php
